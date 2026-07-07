@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Gastos",
+  "description": "Aplicación de gestión de gastos con reconocimiento de tickets mediante Gemini API, historial filtrable, exportación a Excel y sincronización directa con Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
